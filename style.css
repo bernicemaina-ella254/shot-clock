@@ -19,7 +19,9 @@ header {
 header h1 {
   margin: 0;
   font-size: 2em;
-  color:#7B3F00;
+  color:#77440d;
+  text-decoration: dotted underline;
+  text-decoration-color:#77440d;
 } 
 
 u{
