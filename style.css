@@ -21,6 +21,7 @@ header h1 {
   font-size: 2em;
   color:#77440d;
   text-decoration: dotted underline;
+  background-color: var(--accent-color);
   text-decoration-color:#77440d;
 } 
 
