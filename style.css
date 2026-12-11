@@ -1,12 +1,12 @@
 :root{
   --main-color:white;
-  --secondary-color: #a7efa7;
-  --accent-color:black;
+  --secondary-color:white;
+  --accent-color:#a7efa7;
 } 
 
 body {
   background-color: var(--main-color);
-  color: var(--secondary-color);
+  color: black;
   font-family: Arial, sans-serif;
 }
 
@@ -54,15 +54,15 @@ img {
 }
 
 button {
-  background-color:rgb(127, 86, 6);
+  background-color:rgb(168, 116, 10);
   color:white;
-  border: 3px solid rgb(127, 86, 6);
+  border: 3px solid rgb(168, 116, 10);
   padding: 10px 20px;
   cursor: pointer;
 }
 
 button:hover {
-  background-color: rgb(127, 86, 6);
+  background-color: rgb(168, 116, 10);
   color:white;
 }
 
