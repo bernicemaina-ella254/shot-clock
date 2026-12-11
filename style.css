@@ -22,6 +22,11 @@ header h1 {
   color: var(--secondary-color);
 } 
 
+u{
+  text-decoration: underline;
+  color: var(--secondary-color);
+}
+
 nav {
   margin-top: 10px;
 }
