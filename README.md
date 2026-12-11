@@ -1,4 +1,4 @@
-# Shot Clock  &#x2615;
+# Shot Clock  &#x2728;
 
 ## What this site is
 Shot Clock Main Website
@@ -16,7 +16,7 @@ Shows customers drinks and pastries offered by Shot Clock
 Every image, fact and dataset is listed on the About page and in my source record.
 
 ## AI assistance
-None so far
+Claude ai used during debugging and looking for errors
 
 ## What I would do next
 Improve from time to time
