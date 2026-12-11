@@ -1,7 +1,7 @@
 :root{
-  --main-color: #f5f5f5;
-  --secondary-color: #74b774;
-  --accent-color: :black;
+  --main-color:black;
+  --secondary-color: #a7efa7;
+  --accent-color:white;
 } 
 
 body {
@@ -54,20 +54,20 @@ img {
 }
 
 button {
-  background-color:white;
-  color:rgb(127, 86, 6);
-  border: 3px ;
+  background-color:rgb(127, 86, 6);
+  color:white;
+  border: 3px solid rgb(127, 86, 6);
   padding: 10px 20px;
   cursor: pointer;
 }
 
 button:hover {
-  background-color: white;
-  color:rgb(127, 86, 6);
+  background-color: rgb(127, 86, 6);
+  color:white;
 }
 
 footer {
-  background-color: var(--accent-color);
+  background-color: white;
   padding: 20px;
   text-align: center;
 }
