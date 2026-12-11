@@ -1,7 +1,7 @@
 :root{
-  --main-color: #f5f5f5;
-  --secondary-color: #f5f5f5;
-  --accent-color: #f5f5f5;
+  --main-color: black;
+  --secondary-color: #77DD77;
+  --accent-color: :#AEC6CF;
 } 
 
 body {
@@ -42,6 +42,10 @@ main {
 
 section {
   padding: 20px;
+}
+
+p {
+  margin-bottom: 20px;
 }
 
 img {
