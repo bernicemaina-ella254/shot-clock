@@ -54,15 +54,15 @@ img {
 }
 
 button {
-  background-color:papayawhip;
+  background-color:rgb(127, 86, 6);
   color:rgb(127, 86, 6);
-  border: 3px;
+  border: 3px solid rgb(127, 86, 6);
   padding: 10px 20px;
   cursor: pointer;
 }
 
 button:hover {
-  background-color: var(--secondary-color);
+  background-color: rgb(127, 86, 6);
   color:rgb(127, 86, 6);
 }
 
