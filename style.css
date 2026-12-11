@@ -1,7 +1,7 @@
 :root{
-  --main-color:black;
+  --main-color:white;
   --secondary-color: #a7efa7;
-  --accent-color:white;
+  --accent-color:black;
 } 
 
 body {
